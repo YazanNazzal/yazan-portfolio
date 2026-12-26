@@ -325,12 +325,6 @@ export const portfolioData: PortfolioData = {
           "name": "OpenAI Agents SDK"
         },
         {
-          "name": "LangChain"
-        },
-        {
-          "name": "LlamaIndex"
-        },
-        {
           "name": "Vercel AI SDK"
         },
         {
@@ -351,25 +345,10 @@ export const portfolioData: PortfolioData = {
       ]
     },
     {
-      "category": "Vector DBs & LLMOps",
+      "category": "Vector Databases",
       "skills": [
         {
           "name": "pgvector"
-        },
-        {
-          "name": "Pinecone"
-        },
-        {
-          "name": "Qdrant"
-        },
-        {
-          "name": "ChromaDB"
-        },
-        {
-          "name": "LangSmith"
-        },
-        {
-          "name": "Langfuse"
         }
       ]
     },
@@ -381,12 +360,6 @@ export const portfolioData: PortfolioData = {
         },
         {
           "name": "Azure AI Foundry"
-        },
-        {
-          "name": "AWS Bedrock"
-        },
-        {
-          "name": "Google Vertex AI"
         },
         {
           "name": "Gemini API"

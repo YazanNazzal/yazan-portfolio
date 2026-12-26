@@ -3,8 +3,8 @@ import { portfolioData } from '../../data/portfolio';
 import { SectionHeading } from '../ui/SectionHeading';
 import { Reveal } from '../ui/Reveal';
 const icons = [Code2, Database, Smartphone, Braces, Workflow, Users, Bot, Workflow, Database, Cloud];
-const descriptions = ['Interfaces that feel as good as they look.', 'The logic and data behind the experience.', 'Thoughtful experiences, on every screen.', 'The languages behind the applications.', 'A better process makes better software.', 'Communication, collaboration, and problem solving.', 'Agents that plan, use tools, and automate useful work.', 'Frameworks and tools for building and integrating AI agents.', 'Semantic search, tracing, and evaluation for AI systems.', 'Cloud platforms and services for AI applications.'];
-const countLabels = ['tools in the toolkit', 'tools in the toolkit', 'tools in the toolkit', 'languages', 'tools & concepts', 'soft skills', 'skills & techniques', 'tools in the toolkit', 'tools in the toolkit', 'cloud services'];
+const descriptions = ['Interfaces that feel as good as they look.', 'The logic and data behind the experience.', 'Thoughtful experiences, on every screen.', 'The languages behind the applications.', 'A better process makes better software.', 'Communication, collaboration, and problem solving.', 'Agents that plan, use tools, and automate useful work.', 'Frameworks and tools for building and integrating AI agents.', 'Semantic search for AI applications.', 'Cloud platforms and services for AI applications.'];
+const countLabels = ['tools in the toolkit', 'tools in the toolkit', 'tools in the toolkit', 'languages', 'tools & concepts', 'soft skills', 'skills & techniques', 'tools in the toolkit', 'tool in the toolkit', 'cloud services'];
 export function Skills() {
   return <section id="skills" className="editorial-section" aria-labelledby="skills-title"><div className="editorial-container">
     <SectionHeading id="skills-title" title="The tools. The craft." subtitle="A practical toolkit for AI agents, web, mobile, and backend development." />
