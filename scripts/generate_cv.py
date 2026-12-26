@@ -153,7 +153,7 @@ for education_id, label, value in [
         pdf.setFont("Calibri-Bold", 8.4)
         pdf.setFillColor(HexColor(MUTED))
         pdf.drawRightString(RIGHT, PAGE_H - y - 9.6, education_dates[education_id])
-    y = paragraph(clean(value), LEFT + 78, y, WIDTH - 78 - 50) + 3
+    y = paragraph(clean(value), LEFT + 78, y, WIDTH - 78 - 70) + 3
 
 y = section("Skills", y + 8)
 gap = 22

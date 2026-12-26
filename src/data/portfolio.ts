@@ -124,6 +124,7 @@ export const portfolioData: PortfolioData = {
       "degree": "Bachelor of Computer System Engineering",
       "institution": "Arab American University",
       "location": "Jenin, Palestine",
+      "startDate": "2016",
       "endDate": "Oct 2021"
     },
     {
