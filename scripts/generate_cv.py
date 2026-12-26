@@ -140,12 +140,17 @@ for experience in data["experience"]:
     y += 8
 
 y = section("Education", y + 2)
-for label, value in [
-    ("University", "Bachelor of Computer System Engineering - Arab American University, Jenin, Palestine"),
-    ("High School", "Tawjihi (Scientific) - Qabatiya Secondary School, Jenin, Palestine"),
+education_dates = {education["id"]: education.get("endDate") for education in data["education"]}
+for education_id, label, value in [
+    ("bachelor", "University", "Bachelor of Computer System Engineering - Arab American University, Jenin, Palestine"),
+    ("highschool", "High School", "Tawjihi (Scientific) - Qabatiya Secondary School, Jenin, Palestine"),
 ]:
     text(label, LEFT, y, 9.6, True, NAVY)
-    y = paragraph(clean(value), LEFT + 78, y, WIDTH - 78) + 3
+    if education_dates[education_id]:
+        pdf.setFont("Calibri-Bold", 8.4)
+        pdf.setFillColor(HexColor(MUTED))
+        pdf.drawRightString(RIGHT, PAGE_H - y - 9.6, education_dates[education_id])
+    y = paragraph(clean(value), LEFT + 78, y, WIDTH - 78 - 50) + 3
 
 y = section("Skills", y + 8)
 gap = 22

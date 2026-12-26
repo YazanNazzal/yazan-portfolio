@@ -123,7 +123,8 @@ export const portfolioData: PortfolioData = {
       "id": "bachelor",
       "degree": "Bachelor of Computer System Engineering",
       "institution": "Arab American University",
-      "location": "Jenin, Palestine"
+      "location": "Jenin, Palestine",
+      "endDate": "Oct 2021"
     },
     {
       "id": "highschool",
