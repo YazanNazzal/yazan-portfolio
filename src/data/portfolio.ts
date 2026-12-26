@@ -130,7 +130,9 @@ export const portfolioData: PortfolioData = {
       "id": "highschool",
       "degree": "High School Certificate – Tawjihi (Scientific)",
       "institution": "Qabatiya Secondary School",
-      "location": "Jenin, Palestine"
+      "location": "Jenin, Palestine",
+      "startDate": "2015",
+      "endDate": "2016"
     }
   ],
   "skills": [

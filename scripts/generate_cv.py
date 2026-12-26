@@ -140,7 +140,10 @@ for experience in data["experience"]:
     y += 8
 
 y = section("Education", y + 2)
-education_dates = {education["id"]: education.get("endDate") for education in data["education"]}
+education_dates = {
+    education["id"]: " - ".join(filter(None, [education.get("startDate"), education.get("endDate")]))
+    for education in data["education"]
+}
 for education_id, label, value in [
     ("bachelor", "University", "Bachelor of Computer System Engineering - Arab American University, Jenin, Palestine"),
     ("highschool", "High School", "Tawjihi (Scientific) - Qabatiya Secondary School, Jenin, Palestine"),
