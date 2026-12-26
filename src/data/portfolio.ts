@@ -69,8 +69,8 @@ export const portfolioData: PortfolioData = {
       "company": "HexaSol",
       "position": "React Developer",
       "location": "Jenin",
-      "startDate": "Nov 2022",
-      "endDate": "Apr 2023",
+      "startDate": "Nov 2021",
+      "endDate": "Mar 2022",
       "current": false,
       "description": [
         "Developed and maintained ReactJS web applications with a focus on performance and responsiveness.",
@@ -96,8 +96,8 @@ export const portfolioData: PortfolioData = {
       "company": "IConnect Tech",
       "position": "Full-Stack Developer Trainee",
       "location": "Ramallah",
-      "startDate": "Aug 2022",
-      "endDate": "Oct 2022",
+      "startDate": "Jul 2021",
+      "endDate": "Sep 2021",
       "current": false,
       "description": [
         "Completed intensive training in Angular and .NET Core, building multiple projects to solidify full-stack development skills.",
