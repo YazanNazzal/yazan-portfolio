@@ -1,15 +1,11 @@
 import { portfolioData } from '../data/portfolio';
 
 export function SEO() {
-  const { name, title, summary, location, email, github, linkedin } = portfolioData.personal;
+  const { name, location, email, github, linkedin } = portfolioData.personal;
 
   return (
     <>
-      <title>{`${name} — ${title}`}</title>
-      <meta name="description" content={summary} />
-      <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-      {/* Additional */}
+      {/* The title, description, and viewport live in index.html. */}
       <meta name="author" content={name} />
       <meta name="keywords" content={[
         'Software Engineer',

@@ -73,8 +73,8 @@ export const portfolioData: PortfolioData = {
       "endDate": "Mar 2022",
       "current": false,
       "description": [
-        "Developed and maintained ReactJS web applications with a focus on performance and responsiveness.",
-        "Led front-end development for the \"Hakini\" React Native project.",
+        "Developed and maintained React web applications with a focus on performance and responsiveness.",
+        "Led frontend development for the \"Hakini\" React Native project.",
         "Built an MVP mobile app for AZEZA, ensuring timely delivery and high quality.",
         "Contributed actively to code reviews and team knowledge sharing."
       ],
@@ -86,7 +86,7 @@ export const portfolioData: PortfolioData = {
         "MVP Development"
       ],
       "highlights": [
-        "Led front-end development for Hakini React Native project",
+        "Led frontend development for Hakini React Native project",
         "Delivered AZEZA MVP mobile app on schedule",
         "Active contributor to code reviews and team knowledge sharing"
       ]
@@ -575,7 +575,7 @@ export const portfolioData: PortfolioData = {
     },
     {
       "id": "math-tutor-website",
-      "title": "math-tutor-website",
+      "title": "Feedback Studio — Story Image Designer",
       "description": "Turn Arabic and English student feedback into polished, shareable Story images for a mathematics teacher.",
       "longDescription": "A browser-only design studio with 23 templates, local portrait uploads, and 1080 × 1920 PNG exports. Long feedback flows into numbered Stories, and the preview uses the same canvas as the exported image. Text and photographs stay in the browser.",
       "technologies": [
@@ -633,7 +633,7 @@ export const portfolioData: PortfolioData = {
     },
     {
       "id": "poc-react",
-      "title": "ReactJS Proof of Concept",
+      "title": "React Admin Dashboard — Proof of Concept",
       "description": "A React admin dashboard for managing organizations, people, projects, tasks, and timecards.",
       "technologies": [
         "React",

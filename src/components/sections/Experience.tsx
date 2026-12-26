@@ -7,7 +7,7 @@ export function Experience() {
     <SectionHeading id="experience-title" title="Experience that shapes the work." subtitle="The teams, challenges, and ideas that have helped me grow." />
     <div className="career-timeline">{portfolioData.experience.map((job,index) => <Reveal key={job.id} delay={70 * index}>
       <article className="career-entry"><div className="career-date"><span>{job.startDate}</span><span>{job.current ? 'Present' : job.endDate}</span><span className="career-node" aria-hidden="true" /></div>
-      <div className="career-body"><div className="career-heading"><div><span className="career-role">{job.position}</span><h3>{job.company}</h3></div><ArrowUpRight size={24} aria-hidden="true" /></div>
+      <div className="career-body"><div className="career-heading"><div><span className="career-role">{job.position}</span><h3>{job.company}</h3></div></div>
         <p className="career-location"><MapPin size={13} aria-hidden="true" /> {job.location}</p>
         <ul>{job.description.map(point => <li key={point}>{point}</li>)}</ul>
         <div className="technology-tags">{job.technologies.map(tech => <span key={tech}>{tech}</span>)}</div>

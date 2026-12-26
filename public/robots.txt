@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfoliowebsite-eta-teal.vercel.app/sitemap.xml
+Sitemap: https://yazan-nazzal.vercel.app/sitemap.xml

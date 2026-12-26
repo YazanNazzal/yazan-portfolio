@@ -175,7 +175,7 @@ pdf.showPage()
 
 y = section("Projects", 34)
 project_copy = {
-    "devhub": "Developer command center for web and Windows (Electron): projects, Kanban, Markdown notes, clients, private team messaging, and community questions and replies. Read-only GitHub/Vercel/Render integrations, website monitoring, and a Python worker. Next.js, FastAPI, PostgreSQL.",
+    "devhub": "Developer workspace for web and Windows (Electron) that connects projects, GitHub repositories, and Vercel or Render deployments. Creates and links repositories, manages manual and automatic deployments, and monitors websites, with Kanban tasks, Markdown notes, clients, team messaging, and a community space. Next.js, FastAPI, PostgreSQL, and a Python worker.",
     "forme-commerce": "Customizable bilingual storefront and owner dashboard with product variants, inventory, discounts, and cash-on-delivery checkout. Next.js, TypeScript, PostgreSQL, Zustand, Zod, and Sharp; Android/iOS hosted-store wrappers.",
     "blossom-dreams": "Live salon website with treatment browsing, appointment booking, an admin workspace, and Resend email confirmations. FastAPI and PostgreSQL; account-free booking recovery with email verification.",
     "king-of-shisha": "Arabic RTL online store with product browsing, cart, order submission, and an admin dashboard. React frontend with a Supabase backend and responsive product images.",
@@ -203,7 +203,7 @@ for project_id, description in project_copy.items():
 y = paragraph(f'<b><font color="{NAVY}">Additional work:</font></b> ' + " &nbsp; | &nbsp; ".join([
     link("Personal Portfolio", "https://yazan-nazzal.vercel.app/"),
     link("Hakini - Arabic Login UI", projects["hakini-screen"]["githubUrl"]),
-    f'<font color="{BLUE}">ReactJS Admin Dashboard POC</font>',
+    "React Admin Dashboard (proof of concept)",
 ]), LEFT, y, size=9.12, leading=11.5)
 
 y = section("Languages", y + 13)

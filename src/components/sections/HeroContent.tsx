@@ -49,7 +49,7 @@ export function HeroContent({ name, title, summary, email, phone, github, linked
   const stats = [
     { value: String(portfolioData.projects.length).padStart(2, '0'), label: 'Selected projects' },
     { value: String(portfolioData.experience.length).padStart(2, '0'), label: 'Professional roles' },
-    { value: String(new Set(portfolioData.skills.flatMap(group => group.skills.map(skill => skill.name))).size) + '+', label: 'Technologies & tools' },
+    { value: String(new Set(portfolioData.skills.filter(group => group.category !== 'Soft Skills').flatMap(group => group.skills.map(skill => skill.name))).size), label: 'Technologies & tools' },
     { value: 'AI + Web + Mobile', label: 'Built with purpose' },
   ];
   return (
@@ -79,7 +79,7 @@ export function HeroContent({ name, title, summary, email, phone, github, linked
             <div className="portrait-caption"><span className="status-dot" /> Available for opportunities</div>
           </div>
           <div className="portrait-chip chip-react"><span className="chip-dot" /> Mobile Developer</div>
-          <div className="portrait-chip chip-fullstack"><span className="chip-dot" /> Full-stack developer</div>
+          <div className="portrait-chip chip-fullstack"><span className="chip-dot" /> Full-Stack Developer</div>
           <div className="portrait-chip chip-ai"><span className="chip-dot" /> AI Agentic Engineer</div>
         </div>
       </div>
