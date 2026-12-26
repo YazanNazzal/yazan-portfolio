@@ -113,8 +113,8 @@ header()
 y = section("Summary", 126)
 y = paragraph(clean(
     "Software Engineer building full-stack web applications, Windows desktop experiences, mobile apps, "
-    "and AI-powered tools. Develops LLM agents, MCP integrations, and RAG pipelines using Claude, OpenAI, "
-    "and LangGraph. Hands-on work spans developer workspaces, e-commerce, booking platforms, and bilingual "
+    "and AI-powered tools. Develops LLM agents, MCP integrations, and RAG pipelines using Claude "
+    "and OpenAI. Hands-on work spans developer workspaces, e-commerce, booking platforms, and bilingual "
     "document AI, using React, Next.js, FastAPI, PostgreSQL, Flutter, and .NET Core. Focused on maintainable "
     "code, clear interfaces, and practical evaluation."
 ), LEFT, y)
@@ -181,7 +181,7 @@ project_copy = {
     "king-of-shisha": "Arabic RTL online store with product browsing, cart, order submission, and an admin dashboard. React frontend with a Supabase backend and responsive product images.",
     "warraq-pdf-assistant": "Arabic/English document assistant for PDF, Word, TXT, and PowerPoint. Combines BM25 and Gemini semantic retrieval, query rewriting, and reranking to produce answers with document source references.",
     "apartment-reservation": "Graduation project rebuilt with Flutter, Riverpod, GoRouter, and Firebase. Student/owner workflows cover housing search, reservations, approvals, participant chat, notifications, and reviews.",
-    "math-tutor-website": "Browser-only feedback design studio with 23 templates, local portraits, Arabic/English layouts, and multi-page 1080 x 1920 PNG Story exports. React, TypeScript, and Canvas API.",
+    "math-tutor-website": "Browser-only feedback design studio with 24 templates, local portraits, Arabic/English layouts, and multi-page 1080 x 1920 PNG Story exports. React, TypeScript, and Canvas API.",
     "employees-api": "ASP.NET Core 6 REST API for employees, companies, and employee transfers. C#, Entity Framework Core, SQL Server, code-first migrations, and Swagger.",
 }
 for project_id, description in project_copy.items():

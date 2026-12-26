@@ -21,7 +21,7 @@ export const portfolioData: PortfolioData = {
       "endDate": "Present",
       "current": true,
       "description": [
-        "Design and build AI agents and multi-agent workflows using Claude and OpenAI APIs, LangGraph, and the Model Context Protocol (MCP).",
+        "Design and build AI agents and multi-agent workflows using Claude and OpenAI APIs and the Model Context Protocol (MCP).",
         "Develop custom MCP servers and tool integrations that let agents read and act on business systems, including REST APIs, databases, and files.",
         "Build RAG pipelines with vector databases, write evaluation suites to measure agent accuracy, and add guardrails, tracing, and cost controls.",
         "Use AI coding agents such as Codex, Claude Code, and Cursor to speed up delivery while keeping code reviewed, tested, and maintainable."
@@ -30,7 +30,6 @@ export const portfolioData: PortfolioData = {
         "Codex",
         "Claude API",
         "OpenAI API",
-        "LangGraph",
         "MCP",
         "RAG",
         "Vector Databases"
@@ -329,9 +328,6 @@ export const portfolioData: PortfolioData = {
           "name": "LangChain"
         },
         {
-          "name": "LangGraph"
-        },
-        {
           "name": "LlamaIndex"
         },
         {
@@ -577,7 +573,7 @@ export const portfolioData: PortfolioData = {
       "id": "math-tutor-website",
       "title": "Feedback Studio — Story Image Designer",
       "description": "Turn Arabic and English student feedback into polished, shareable Story images for a mathematics teacher.",
-      "longDescription": "A browser-only design studio with 23 templates, local portrait uploads, and 1080 × 1920 PNG exports. Long feedback flows into numbered Stories, and the preview uses the same canvas as the exported image. Text and photographs stay in the browser.",
+      "longDescription": "A browser-only design studio with 24 templates, local portrait uploads, and 1080 × 1920 PNG exports. Long feedback flows into numbered Stories, and the preview uses the same canvas as the exported image. Text and photographs stay in the browser.",
       "technologies": [
         "React",
         "TypeScript",
@@ -586,12 +582,12 @@ export const portfolioData: PortfolioData = {
         "Vite"
       ],
       "category": "web",
-      "githubUrl": "https://github.com/YazanNazzal/math-tutor-website",
+      "githubUrl": "https://github.com/YazanNazzal/feedback-studio",
       "liveUrl": "https://timaalghoul.vercel.app/",
       "featured": true,
       "highlights": [
         "Arabic and English text with locally bundled fonts",
-        "23 visual templates with proportional portrait cropping",
+        "24 visual templates with proportional portrait cropping",
         "Multi-page PNG downloads and native sharing on supported browsers"
       ]
     },
@@ -608,7 +604,7 @@ export const portfolioData: PortfolioData = {
         "Swagger"
       ],
       "category": "backend",
-      "githubUrl": "https://github.com/YazanNazzal/EmployeesAPI-main",
+      "githubUrl": "https://github.com/YazanNazzal/employees-companies-api",
       "featured": false,
       "highlights": [
         "Employee CRUD and company management endpoints",

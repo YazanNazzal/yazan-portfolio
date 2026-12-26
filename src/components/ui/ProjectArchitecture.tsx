@@ -19,7 +19,7 @@ const flows: Record<string, { label: string; detail: string }[]> = {
   ],
   'math-tutor-website': [
     { label: 'Feedback & portrait', detail: 'Arabic or English text and a local photo' },
-    { label: 'Canvas design', detail: '23 templates with multi-page text layout' },
+    { label: 'Canvas design', detail: '24 templates with multi-page text layout' },
     { label: 'Export & share', detail: '1080 × 1920 PNG Stories from the browser' },
   ],
   'hakini-screen': [

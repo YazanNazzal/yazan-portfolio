@@ -12,7 +12,6 @@ export function SEO() {
         'AI Agentic Engineer',
         'MCP',
         'RAG',
-        'LangGraph',
         'React',
         'React Native',
         'Angular',
