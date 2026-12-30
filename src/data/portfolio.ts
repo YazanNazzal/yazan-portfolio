@@ -533,7 +533,7 @@ export const portfolioData: PortfolioData = {
       "featured": true,
       "longDescription": "Students can search housing by location, price, rating, and eligibility, explore apartment and room details, and submit reservation requests for chosen dates. Owners manage listings and rooms, approve or reject requests, and review their reservation calendar. Cancellation and renewal workflows support changes to a stay. The current implementation reconstructs the workflows documented in my original graduation-project report.",
       "githubUrl": "https://github.com/YazanNazzal/apartment_reservation_app",
-      "liveUrl": "https://apartment-reservation-ap-d7a35.web.app/#/login",
+      "liveUrl": "https://campus-home-yazan.vercel.app/#/login",
       "highlights": [
         "Arabic and English interfaces with right-to-left layout support",
         "Firebase Authentication and separate student/owner routes",
